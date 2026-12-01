@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chavela</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <!-- PANTALLA PRINCIPAL -->
+        <section id="inicio">
+
+            <h1>Chavela ♡</h1>
+
+            <p>Hay cosas bonitas que merecen ser dichas...</p>
+
+            <nav class="menu">
+
+                <button onclick="mostrarSeccion('gustos')">
+                    Lo que me gusta de ti
+                </button>
+
+                <button onclick="mostrarSeccion('flores')">
+                    Unos lirios para ti
+                </button>
+
+                <button onclick="mostrarSeccion('carta')">
+                    Una carta para ti
+                </button>
+
+            </nav>
+
+        </section>
+
+
+        <!-- SECCIÓN 1: LO QUE ME GUSTA DE TI -->
+        <section id="gustos" class="seccion">
+
+            <h2>Lo que me gusta de ti ♡</h2>
+
+            <p class="subtitulo">
+                Hay pequeñas cosas de ti que hacen que seas especial.
+            </p>
+
+            <div class="tarjetas">
+
+                <div class="tarjeta">
+                    <span>♡</span>
+                    <h3>Tu sonrisa</h3>
+                    <p>Porque tienes una forma muy bonita de sonreír.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <span>♡</span>
+                    <h3>Tu personalidad</h3>
+                    <p>Porque tienes un corazón de pollo.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <span>♡</span>
+                    <h3>Tu forma de ser</h3>
+                    <p>Porque disfruto mucho poder conocerte y lo quiero seguir haciendo.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <span>♡</span>
+                    <h3>Tus ojos</h3>
+                    <p>Para mí es lo más bonito de ti. Tienes unos ojos muy bonitos.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <span>♡</span>
+                    <h3>Eres muy tierna</h3>
+                    <p>Eres muy tierna. Me gusta mucho que estés atenta a mí y que siempre me hables bonito.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <span>♡</span>
+                    <h3>Que eres bajita</h3>
+                    <p>Me gusta que seas bajita, me parece muy tierno.</p>
+                </div>
+
+            </div>
+
+            <button onclick="volverInicio()">Volver</button>
+
+        </section>
+
+
+        <!-- SECCIÓN 2: LOS LIRIOS -->
+        <section id="flores" class="seccion">
+
+            <h2>Unos lirios para mi delirio ♡</h2>
+
+            <p class="subtitulo">
+                Ayer no fue un buen día y como todavía no nos podemos ver,
+                entonces fue lo más creativo que se me ocurrió para darte flores.
+            </p>
+
+            <div class="contenedor-flores">
+
+                <img src="lirios.png" alt="Un ramo de lirios para ti">
+
+            </div>
+
+            <p class="dedicatoria">
+                Un pequeño detalle para alguien pequeño.
+            </p>
+
+            <button onclick="volverInicio()">Volver</button>
+
+        </section>
+
+
+        <!-- SECCIÓN 3: LA CARTA -->
+        <section id="carta" class="seccion">
+
+            <h2>Algo que quería decirte ♡</h2>
+
+            <p class="subtitulo">
+                Hay algo que quiero que leas...
+            </p>
+
+            <div class="sobre" id="sobre">
+
+                <div class="icono-sobre">💌</div>
+
+                <p>Un mensaje para ti</p>
+
+                <button onclick="abrirCarta()">
+                    Abrir mi carta ♡
+                </button>
+
+            </div>
+
+            <div class="carta-abierta" id="mensajeCarta">
+
+<h3>Para Chavela ♡</h3>
+
+<p>
+    Bueno, primero que nada, espero que te haya gustado este pequeño detalle.
+    No sabía muy bien qué regalarte, así que decidí utilizar la poca creatividad que tengo en esto.
+</p>
+
+<p>
+    Quería decirte que me gusta mucho conocerte, hablar contigo y descubrir
+    poco a poco esas pequeñas cosas que te hacen ser tú.
+</p>
+
+<p>
+    No sé qué nos depare el tiempo, pero sí sé que me gustaría seguir conociéndote,
+    compartir más momentos contigo, reírnos de cualquier bobada y crear recuerdos bonitos.
+</p>
+
+<p>
+    También quiero que sepas que confío mucho en ti. Me gusta la tranquilidad
+    que me transmites y la forma en que podemos hablar. Espero que siempre podamos
+    tener esa confianza para ser nosotros mismos, hablar de cualquier cosa
+    y sentirnos cómodos.
+</p>
+
+<p>
+    No quiero apresurar nada ni ponerle nombre a las cosas antes de tiempo.
+    Prefiero que disfrutemos el proceso, que nos conozcamos de verdad
+    y que las cosas vayan tomando su propio rumbo.
+</p>
+
+<p>
+    Por ahora, solo quería recordarte que me pareces una personita muy especial
+    y que me alegra mucho haberte conocido.
+</p>
+
+<p>
+    Y bueno, no te acostumbres a recibir páginas web personalizadas porque
+    todavía me falta aprender mucho para poder hacer cosas mas bonitas
+</p>
+
+<p class="firma">
+    Con mucho cariño,<br>
+    Samuel
+</p>
+
+
+            </div>
+
+            <button onclick="volverInicio()">Volver</button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
